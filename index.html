@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bright Fineman | Computer Science Student & Web Developer</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Arial, sans-serif; }
+body { background: #f8f9fa; color: #222; line-height: 1.6; }
+header { background: #0a192f; color: white; padding: 15px 5%; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 100; }
+header h2 { color: #00c853; font-size: 22px; }
+nav a { color: white; text-decoration: none; margin-left: 18px; font-size: 15px; }
+nav a:hover { color: #00c853; }
+.hero { background: #0a192f; color: white; text-align: center; padding: 60px 20px; }
+.hero img { width: 170px; height: 170px; border-radius: 50%; border: 4px solid #00c853; object-fit: cover; }
+.hero h1 { font-size: 38px; margin-top: 15px; }
+.hero p { color: #ccc; max-width: 600px; margin: 10px auto; }
+.btn { display: inline-block; background: #00c853; color: white; padding: 12px 25px; border-radius: 30px; text-decoration: none; margin: 10px 5px; font-weight: bold; }
+.btn-outline { background: transparent; border: 2px solid #00c853; }
+section { max-width: 900px; margin: 30px auto; background: white; padding: 30px; border-radius: 12px; box-shadow: 0 2px 10px rgba(0,0,0,0.08); }
+h2 { color: #0a192f; margin-bottom: 15px; border-left: 5px solid #00c853; padding-left: 10px; text-align: left; }
+.skill { margin: 12px 0; text-align: left; }
+.bar { background: #eee; height: 10px; border-radius: 10px; overflow: hidden; }
+.fill { height: 10px; background: #00c853; }
+.grid { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; }
+.card { background: #f1f8e9; padding: 18px; border-radius: 10px; text-align: left; }
+.card h3 { margin-bottom: 8px; }
+input, textarea { width: 100%; padding: 12px; margin: 8px 0; border: 1px solid #ccc; border-radius: 8px; }
+button { background: #00c853; color: white; border: none; padding: 13px 25px; border-radius: 8px; font-size: 16px; cursor: pointer; }
+footer { background: #0a192f; color: white; text-align: center; padding: 20px; margin-top: 30px; }
+@media (max-width: 600px) { .grid { grid-template-columns: 1fr; } nav { display: none; } .hero h1 { font-size: 28px; } }
+</style>
+</head>
+<body>
+
+<header>
+<h2>BRIGHT<span style="color:white;">.</span>FINEMAN</h2>
+<nav>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#services">Services</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<div class="hero">
+<img src="https://i.postimg.cc/bJpX2PBr/image.jpg" alt="Bright Fineman">
+<h1>Hi, I'm Bright Fineman</h1>
+<p>Computer Science Student | Python Developer | Web Developer | Data Analyst in Nigeria</p>
+<p>I build clean, fast and professional websites and Python tools that solve real problems.</p>
+<a class="btn" href="#projects">View My Work</a>
+<a class="btn btn-outline" href="https://wa.me/2349038208048">Chat On WhatsApp</a>
+</div>
+
+<section id="about">
+<h2>About Me</h2>
+<p>Hello! My name is Bright Fineman. I am a Computer Science student in Nigeria with a passion for technology, problem solving and building things people can use.</p>
+<br>
+<p>I am currently learning Python, HTML, CSS, JavaScript and Data Analysis. My goal is to become a full Software Developer and work on projects that help students, businesses and communities in Nigeria.</p>
+</section>
+
+<section id="skills">
+<h2>My Skills</h2>
+<div class="skill"><p>Python - 80%</p><div class="bar"><div class="fill" style="width:80%"></div></div></div>
+<div class="skill"><p>HTML & CSS - 85%</p><div class="bar"><div class="fill" style="width:85%"></div></div></div>
+<div class="skill"><p>JavaScript - 65%</p><div class="bar"><div class="fill" style="width:65%"></div></div></div>
+<div class="skill"><p>Data Analysis - 70%</p><div class="bar"><div class="fill" style="width:70%"></div></div></div>
+</section>
+<section id="projects">
+<h2>My Projects</h2>
+<div class="grid">
+<div class="card"><h3>Portfolio Website</h3><p>A professional personal website with dark mode, projects and contact section. Built with HTML, CSS and JavaScript.</p></div>
+<div class="card"><h3>JAMB Checker App</h3><p>Enter your JAMB score and it instantly tells you if you passed. Pass mark is 180.</p></div>
+<div class="card"><h3>NYSC Allowance Calculator</h3><p>Calculates 77,000 x 12 months = 924,000 total allowance for NYSC year.</p></div>
+<div class="card"><h3>Grade Checker</h3><p>Converts your score to grade: 70+ = A, 60+ = B, 50+ = C, 40+ = D, below 40 = F.</p></div>
+</div>
+</section>
+
+<section id="services">
+<h2>What I Can Do For You</h2>
+<div class="grid">
+<div class="card"><h3>✅ Personal Website</h3><p>I can build a personal portfolio website like this one for you.</p></div>
+<div class="card"><h3>✅ Business Website</h3><p>I can build a simple website for your shop, school or church.</p></div>
+<div class="card"><h3>✅ Python Tools</h3><p>I can build calculators, checkers and small automation tools with Python.</p></div>
+<div class="card"><h3>✅ Data Analysis</h3><p>I can help you clean and analyse data with Python.</p></div>
+</div>
+</section>
+
+<section id="contact">
+<h2>Contact Me</h2>
+<p>Have a project in mind? Send me a message. It will come straight to my email.</p>
+<form action="https://formsubmit.co/brightfineman001@gmail.com" method="POST">
+<input type="text" name="name" placeholder="Your Name" required>
+<input type="email" name="email" placeholder="Your Email" required>
+<textarea name="message" rows="4" placeholder="Your Message" required></textarea>
+<input type="hidden" name="_captcha" value="false">
+<button type="submit">Send Message</button>
+</form>
+<br>
+<p><b>Email:</b> brightfineman001@gmail.com</p>
+<p><b>Phone / WhatsApp:</b> 09038208048</p>
+<p><b>Location:</b> Nigeria</p>
+</section>
+
+<footer>
+<p>© 2026 Bright Fineman | Built with HTML, CSS & JavaScript | Hosted on GitHub Pages</p>
+</footer>
+
+</body>
+</html>
